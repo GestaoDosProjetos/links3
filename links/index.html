@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Junior Foco | Ofertas e links</title>
+<meta name="description" content="Ofertas dos produtos que o Junior Foco usa e testa, no WhatsApp e no Telegram. Eu aviso quando o preço cair.">
+<meta name="theme-color" content="#0c0c0c">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://juniorfoco.com.br/links/">
+<meta property="og:title" content="Junior Foco | Ofertas e links">
+<meta property="og:description" content="Ofertas dos produtos que o Junior Foco usa e testa, no WhatsApp e no Telegram. Eu aviso quando o preço cair.">
+<meta property="og:image" content="https://juniorfoco.com.br/assets/og.jpg">
+<link rel="canonical" href="https://juniorfoco.com.br/links/">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+  :root {
+    --fundo: #0c0c0c;
+    --fundo2: #181818;
+    --cartao: rgba(255, 255, 255, 0.055);
+    --borda: rgba(255, 255, 255, 0.1);
+    --texto: #fafafa;
+    --suave: #bdb6a3;
+    --roxo: #ffb800;
+    --roxo2: #ffd400;
+    --rosa: #ff9500;
+    --zap: #25d366;
+    --zap2: #12a150;
+    --tg: #229ed9;
+    --ouro: #ffcf3a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Roboto, Arial, sans-serif;
+    color: var(--texto);
+    background: var(--fundo);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  a { color: inherit; }
+  .pagina {
+    width: 100%; max-width: 480px; margin: 0 auto;
+    padding: 0 16px calc(28px + env(safe-area-inset-bottom));
+    position: relative;
+  }
+
+  /* Capa: o estúdio do Júlio */
+  .capa {
+    position: relative; height: 190px; margin: 0 -16px;
+    background:
+      radial-gradient(60% 90% at 50% 0%, rgba(255, 212, 0, 0.45), transparent 70%),
+      repeating-linear-gradient(135deg, rgba(255, 212, 0, 0.09) 0 14px, transparent 14px 28px),
+      #111;
+  }
+  .capa::after {
+    content: ""; position: absolute; inset: 0 0 -2px 0;
+    background:
+      linear-gradient(180deg, rgba(12, 12, 12, 0.15) 0%, rgba(12, 12, 12, 0.6) 55%, var(--fundo) 92%, var(--fundo) 100%),
+      radial-gradient(120% 80% at 50% 0%, transparent 40%, rgba(12, 12, 12, 0.5) 100%);
+  }
+  .brilho {
+    position: absolute; left: 0; right: 0; top: 120px; height: 420px; margin: 0 auto; width: 100%; max-width: 420px;
+    background: radial-gradient(closest-side, rgba(255, 184, 0, 0.35), transparent);
+    pointer-events: none; z-index: 0;
+  }
+
+  .perfil { position: relative; z-index: 1; text-align: center; margin-top: -64px; }
+  .avatar {
+    width: 112px; height: 112px; border-radius: 50%; padding: 4px;
+    background: linear-gradient(135deg, var(--roxo2), var(--rosa));
+    box-shadow: 0 10px 40px rgba(255, 212, 0, 0.55);
+    display: inline-block;
+  }
+  .avatar img {
+    width: 100%; height: 100%; border-radius: 50%; display: block;
+    border: 3px solid var(--fundo); object-fit: cover;
+  }
+  h1 { font-size: 26px; font-weight: 800; margin-top: 12px; letter-spacing: 0.2px; }
+  h1 .sobre { color: var(--roxo2); }
+  .arroba { color: var(--suave); font-size: 14px; margin-top: 2px; }
+  .bio { font-size: 15.5px; line-height: 1.45; margin: 12px auto 0; max-width: 340px; color: #eeeae0; }
+
+  /* Bloco das ofertas */
+  .ofertas {
+    position: relative; z-index: 1; margin-top: 24px; padding: 20px 16px 18px;
+    border-radius: 22px; text-align: center;
+    background: linear-gradient(160deg, rgba(255, 184, 0, 0.22), rgba(255, 149, 0, 0.1) 60%, rgba(255, 255, 255, 0.03));
+    border: 1px solid rgba(255, 212, 0, 0.45);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.03) inset, 0 18px 50px rgba(120, 85, 0, 0.35);
+  }
+  .etiqueta {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase;
+    color: #1b0f00; background: var(--ouro); padding: 5px 10px; border-radius: 999px;
+  }
+  .ofertas h2 { font-size: 23px; line-height: 1.2; font-weight: 800; margin-top: 12px; }
+  .ofertas h2 em { font-style: normal; background: linear-gradient(90deg, var(--ouro), #ffe58a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .ofertas p.promessa { color: #e6e1d4; font-size: 15px; line-height: 1.45; margin-top: 8px; }
+
+  .botao {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    width: 100%; min-height: 58px; padding: 14px 18px; border-radius: 16px;
+    text-decoration: none; font-weight: 800; font-size: 17px; color: #fff;
+    -webkit-tap-highlight-color: transparent; transition: transform 0.12s ease, filter 0.12s ease;
+  }
+  .botao:active { transform: scale(0.98); }
+  .botao:hover { filter: brightness(1.06); }
+  .botao svg { width: 26px; height: 26px; fill: #fff; flex: 0 0 auto; }
+  .zap {
+    margin-top: 18px; min-height: 64px; font-size: 18px;
+    background: linear-gradient(135deg, var(--zap2), var(--zap));
+    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+    position: relative; overflow: hidden;
+  }
+  .zap::after {
+    content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+    background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+    animation: varrer 3.2s ease-in-out 1s infinite;
+  }
+  @keyframes varrer { 0% { left: -60%; } 45%, 100% { left: 130%; } }
+  .dica { font-size: 13.5px; color: var(--suave); margin-top: 10px; line-height: 1.4; }
+  .dica b { color: #fff; }
+  .tg { margin-top: 14px; background: rgba(34, 158, 217, 0.16); border: 1px solid rgba(34, 158, 217, 0.55); font-size: 16px; min-height: 52px; }
+  .tg svg { fill: var(--tg); }
+
+  .selos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 16px; }
+  .selos span {
+    font-size: 12.5px; color: #f3efe4; padding: 6px 10px; border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07); border: 1px solid var(--borda); white-space: nowrap;
+  }
+  .selos span::before { content: "✓ "; color: var(--zap); font-weight: 800; }
+
+  /* Seções */
+  section.secao { position: relative; z-index: 1; margin-top: 28px; }
+  .secao h3 { font-size: 13px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--suave); margin: 0 4px 12px; }
+
+  .video {
+    display: block; text-decoration: none; border-radius: 18px; overflow: hidden;
+    background: var(--cartao); border: 1px solid var(--borda);
+    -webkit-tap-highlight-color: transparent; transition: transform 0.12s ease;
+  }
+  .video:active { transform: scale(0.985); }
+  .video .thumb { position: relative; aspect-ratio: 16 / 9; background: #1c1c1c; }
+  .video .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .video .play {
+    position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px;
+    border-radius: 50%; background: rgba(255, 0, 51, 0.92); display: grid; place-items: center;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  }
+  .video .play svg { width: 24px; height: 24px; fill: #fff; margin-left: 3px; }
+  .video .info { padding: 12px 14px 14px; }
+  .video .info strong { display: block; font-size: 16px; line-height: 1.3; }
+  .video .info span { display: block; font-size: 13px; color: var(--suave); margin-top: 4px; }
+
+  .lista { display: flex; flex-direction: column; gap: 10px; }
+  .item {
+    display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 16px;
+    background: var(--cartao); border: 1px solid var(--borda); text-decoration: none;
+    -webkit-tap-highlight-color: transparent; transition: transform 0.12s ease, background 0.12s ease;
+  }
+  .item:hover { background: rgba(255, 255, 255, 0.09); }
+  .item:active { transform: scale(0.985); }
+  .item .ico { flex: 0 0 auto; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-size: 22px; }
+  .item .ico svg { width: 24px; height: 24px; fill: #fff; }
+  .item .txt { flex: 1 1 auto; min-width: 0; }
+  .item .txt strong { display: block; font-size: 15.5px; }
+  .item .txt span { display: block; font-size: 13px; color: var(--suave); margin-top: 2px; }
+  .item .seta { color: var(--suave); font-size: 22px; flex: 0 0 auto; }
+  .ico.note { background: linear-gradient(135deg, #3d6bff, var(--roxo)); }
+  .ico.supl { background: linear-gradient(135deg, #18b26b, #6ad14a); }
+  .ico.yt { background: #ff0033; }
+
+  footer { position: relative; z-index: 1; text-align: center; margin-top: 32px; font-size: 12px; line-height: 1.6; color: rgba(189, 182, 163, 0.75); }
+  footer strong { color: var(--suave); }
+
+  @media (max-width: 350px) {
+    h1 { font-size: 23px; }
+    .ofertas h2 { font-size: 20px; }
+    .zap { font-size: 16.5px; }
+    .selos span { font-size: 11.5px; }
+  }
+  @media (min-width: 520px) {
+    .capa { height: 230px; border-radius: 0 0 28px 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .zap::after { animation: none; }
+    * { transition: none !important; }
+  }
+  .ico.ig { background: linear-gradient(135deg, #f9a825, #e1306c 55%, #833ab4); }
+  .ico.tt { background: #111; border: 1px solid rgba(255, 255, 255, 0.18); }
+  .ico.vid { background: linear-gradient(135deg, var(--roxo), var(--roxo2)); }
+  .etiqueta { color: #111; }
+  .avatar img { border-color: var(--fundo); }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <div class="capa" aria-hidden="true"></div>
+  <div class="brilho"></div>
+
+  <header class="perfil">
+    <span class="avatar"><img src="/assets/avatar.jpg" alt="Junior, do Junior Foco" width="104" height="104"></span>
+    <h1>Junior <span class="sobre">Foco</span></h1>
+    <p class="arroba">@canaljuniorfoco no YouTube</p>
+    <p class="bio">Eu uso os produtos por meses antes de falar deles. Review de verdade, sem hype.</p>
+  </header>
+
+  <section class="ofertas" aria-labelledby="t-ofertas">
+    <span class="etiqueta">🔥 Canal de ofertas</span>
+    <h2 id="t-ofertas">Ofertas dos produtos <em>que eu testo</em></h2>
+    <p class="promessa">Eu aviso quando o preço cair. Só o que já passou pelas minhas mãos, sem enxurrada de promoção.</p>
+
+    <a class="botao zap" href="/whatsapp/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
+      Entrar no WhatsApp
+    </a>
+    <p class="dica">Ao abrir, toque em <b>Seguir</b> e depois no <b>🔔</b> para receber os avisos.</p>
+
+    <a class="botao tg" href="/telegram/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 3.6 2.9 10.8c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6ZM9.6 15l-.4 3.4-1.4-4.6 10.6-6.7c.5-.3.9-.1.6.2L9.6 15Z"/></svg>
+      Prefiro o Telegram
+    </a>
+
+    <div class="selos">
+      <span>Grátis</span>
+      <span>Só produtos testados</span>
+      <span>Saia quando quiser</span>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-youtube">
+    <h3 id="t-youtube">No YouTube</h3>
+    <div class="lista">
+      <a class="item" href="https://www.youtube.com/@canaljuniorfoco/videos">
+        <span class="ico vid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="txt"><strong>Ver os vídeos do canal</strong><span>Reviews de longo prazo e testes de uso real</span></span>
+        <span class="seta">›</span>
+      </a>
+      <a class="item" href="https://www.youtube.com/@canaljuniorfoco?sub_confirmation=1">
+        <span class="ico yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15V9l5.8 3-5.8 3Z"/></svg></span>
+        <span class="txt"><strong>Inscreva-se no canal</strong><span>Para não perder os próximos reviews</span></span>
+        <span class="seta">›</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-redes">
+    <h3 id="t-redes">Nas redes</h3>
+    <div class="lista">
+      <a class="item" href="https://instagram.com/canaljuniorfoco">
+        <span class="ico ig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3Zm0 7.8A3.1 3.1 0 1 1 15.1 12 3.1 3.1 0 0 1 12 15.1Zm6-8a1.1 1.1 0 1 1-1.1-1.1A1.1 1.1 0 0 1 18 7.1ZM21.5 8.2a5.5 5.5 0 0 0-1.5-3.9 5.5 5.5 0 0 0-3.9-1.5C14.6 2.7 9.4 2.7 7.9 2.8a5.5 5.5 0 0 0-3.9 1.5 5.5 5.5 0 0 0-1.5 3.9c-.1 1.5-.1 6.7 0 8.2a5.5 5.5 0 0 0 1.5 3.9 5.5 5.5 0 0 0 3.9 1.5c1.5.1 6.7.1 8.2 0a5.5 5.5 0 0 0 3.9-1.5 5.5 5.5 0 0 0 1.5-3.9c.1-1.5.1-6.7 0-8.2Zm-2 9.9a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.2.4-5.6.4s-4.3.1-5.6-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.2-.4-5.6s-.1-4.3.4-5.6a3.2 3.2 0 0 1 1.8-1.8c1.3-.5 4.2-.4 5.6-.4s4.3-.1 5.6.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.2.4 5.6s.1 4.3-.4 5.6Z"/></svg></span>
+        <span class="txt"><strong>Instagram</strong><span>@canaljuniorfoco</span></span>
+        <span class="seta">›</span>
+      </a>
+      <a class="item" href="https://tiktok.com/@canaljuniorfoco">
+        <span class="ico tt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2-2.7V9.3a6.2 6.2 0 1 0 5.3 6.1V8.6a7.6 7.6 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4Z"/></svg></span>
+        <span class="txt"><strong>TikTok</strong><span>@canaljuniorfoco</span></span>
+        <span class="seta">›</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <strong>Junior Foco</strong><br>
+    Os links de produtos podem gerar comissão para o canal,<br>sem custo extra para você.
+  </footer>
+</div>
+</body>
+</html>
